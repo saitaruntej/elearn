@@ -1,0 +1,16 @@
+{
+    "name": "elearn",
+    "version": "1.0.0",
+    "title": "eLearn",
+    "description": "Open edX Mobile Learning App for Ubuntu Touch",
+    "maintainer": "Your Name <your.email@example.com>",
+    "framework": "ubuntu-sdk-20.04",
+    "architecture": "armhf",
+    "hooks": {
+        "elearn": {
+            "apparmor": "elearn.apparmor",
+            "desktop": "elearn.desktop"
+        }
+    },
+    "icon": "icons/eLearn.svg"
+}

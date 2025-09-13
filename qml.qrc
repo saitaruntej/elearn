@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/">
+        <file>test.qml</file>
+        <file>qml/Main.qml</file>
+        <file>qml/pages/HomePage.qml</file>
+        <file>qml/pages/BrowseCoursesPage.qml</file>
+        <file>qml/pages/MyCoursesPage.qml</file>
+        <file>qml/pages/SettingsPage.qml</file>
+        <file>qml/pages/AboutPage.qml</file>
+        <file>qml/pages/CourseDetailPage.qml</file>
+        <file>qml/pages/VideoPlayerPage.qml</file>
+        <file>qml/pages/QuizPage.qml</file>
+        <file>qml/pages/CoursePlayerPage.qml</file>
+        <file>qml/components/CourseCard.qml</file>
+        <file>qml/components/StatCard.qml</file>
+        <file>qml/components/ActivityItem.qml</file>
+        <file>qml/components/EnrolledCourseCard.qml</file>
+        <file>qml/components/CourseOutlineItem.qml</file>
+        <file>qml/components/QuestionItem.qml</file>
+        <file>qml/components/VideoPlayer.qml</file>
+        <file>qml/components/CategoryCard.qml</file>
+        <file>qml/Theme.qml</file>
+        <file>qml/js/api.js</file>
+        <file>qml/js/offline.js</file>
+    </qresource>
+</RCC>

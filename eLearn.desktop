@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=eLearn
+Comment=Open edX Mobile Learning App
+Exec=qmlscene --desktop_file_hint=%i qml/Main.qml
+Icon=eLearn
+Terminal=false
+Type=Application
+X-Ubuntu-Touch=true
+X-Ubuntu-Application-Version=1.0.0

@@ -1,0 +1,47 @@
+name: elearn
+version: '1.0.0'
+summary: Open edX Mobile Learning App for Ubuntu Touch/Lomiri
+description: |
+  A comprehensive mobile learning application designed specifically for Ubuntu Touch 
+  and Lomiri platforms, providing seamless access to Open edX courses with offline 
+  capabilities.
+
+grade: stable
+confinement: strict
+
+base: core20
+
+parts:
+  elearn:
+    plugin: cmake
+    source: .
+    build-packages:
+      - qt5-default
+      - qtmultimedia5-dev
+      - libkf5kirigami2-dev
+      - cmake
+      - build-essential
+    stage-packages:
+      - qt5-default
+      - qtmultimedia5-dev
+      - libkf5kirigami2-5
+    cmake-parameters:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DCMAKE_INSTALL_PREFIX=/snap/elearn/current
+
+apps:
+  elearn:
+    command: bin/elearn
+    plugs:
+      - network
+      - home
+      - removable-media
+    desktop: share/applications/eLearn.desktop
+
+plugs:
+  network:
+    interface: network
+  home:
+    interface: home
+  removable-media:
+    interface: removable-media

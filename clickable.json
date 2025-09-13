@@ -1,0 +1,33 @@
+{
+    "name": "eLearn",
+    "version": "1.0.0",
+    "description": "Open edX Mobile Learning App for Ubuntu Touch/Lomiri",
+    "maintainer": "eLearn Team <team@elearn.ubuntu-touch.org>",
+    "framework": "ubuntu-sdk-20.04",
+    "architecture": "arm64",
+    "hooks": {
+        "eLearn": {
+            "apparmor": "eLearn.apparmor",
+            "desktop": "eLearn.desktop"
+        }
+    },
+    "permissions": [
+        {
+            "network": {
+                "access": "external"
+            }
+        },
+        {
+            "storage": {
+                "access": "private"
+            }
+        }
+    ],
+    "build": {
+        "type": "cmake",
+        "source": ".",
+        "buildDir": "build"
+    }
+
+
+}
